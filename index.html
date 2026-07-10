@@ -3,11 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Asmit Parajuli - BSc CSIT Student | Frontend Developer Portfolio">
+  <meta name="description" content="Asmit Parajuli - BSc CSIT Student | Full Stack Web Development Portfolio">
   <meta name="author" content="Asmit Parajuli">
   <title>Asmit Parajuli | Portfolio</title>
   <link rel="stylesheet" href="style.css">
-  <!-- Google Fonts: Inter for clean professional typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -17,7 +16,7 @@
   <!-- ========== Navigation ========== -->
   <header class="header" id="top">
     <nav class="nav container">
-      <a href="#top" class="nav__logo">AP<span>.</span></a>
+      <a href="#top" class="nav__logo">Asmit<span>.</span></a>
 
       <input type="checkbox" id="nav-toggle" class="nav__toggle-checkbox" aria-hidden="true">
       <label for="nav-toggle" class="nav__toggle" aria-label="Toggle navigation menu">
@@ -47,15 +46,14 @@
           <h1 class="hero__name">Asmit Parajuli</h1>
           <p class="hero__title">BSc CSIT Student</p>
           <p class="hero__intro">
-            A passionate computer science student with a strong interest in building
-            clean, user-friendly web experiences. I combine technical curiosity with
-            leadership experience to grow as a frontend developer.
+            A dedicated computer science student focused on building reliable,
+            user-centered web applications. I combine technical learning with
+            leadership experience as I grow toward full stack web development.
           </p>
           <a href="#contact" class="btn btn--primary">Contact Me</a>
         </div>
 
         <div class="hero__image-wrapper">
-          <!-- Replace images/profile.jpg with your professional photo -->
           <div class="hero__image-placeholder" role="img" aria-label="Professional profile photo placeholder">
             <span class="hero__initials">AP</span>
           </div>
@@ -66,6 +64,7 @@
     <!-- ========== About Me ========== -->
     <section class="section about" id="about">
       <div class="container">
+        <p class="section__label">About</p>
         <h2 class="section__title">About Me</h2>
         <div class="section__divider"></div>
 
@@ -89,15 +88,30 @@
             <h3 class="about__goals-title">Career Goals</h3>
             <ul class="about__goals-list">
               <li>
-                <span class="goal-icon" aria-hidden="true">&#9679;</span>
-                Frontend Development
+                <span class="icon-box icon-box--sm" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </span>
+                Full Stack Web Development
               </li>
               <li>
-                <span class="goal-icon" aria-hidden="true">&#9679;</span>
+                <span class="icon-box icon-box--sm" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                  </svg>
+                </span>
                 Networking
               </li>
               <li>
-                <span class="goal-icon" aria-hidden="true">&#9679;</span>
+                <span class="icon-box icon-box--sm" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  </svg>
+                </span>
                 Cybersecurity
               </li>
             </ul>
@@ -109,6 +123,7 @@
     <!-- ========== Skills ========== -->
     <section class="section skills" id="skills">
       <div class="container">
+        <p class="section__label">Expertise</p>
         <h2 class="section__title">Skills</h2>
         <div class="section__divider"></div>
         <p class="section__subtitle">Technical abilities and soft skills I bring to every project.</p>
@@ -157,19 +172,37 @@
           </article>
 
           <article class="skill-card">
-            <div class="skill-card__icon">&#9733;</div>
+            <div class="skill-card__icon skill-card__icon--soft">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
             <h3 class="skill-card__title">Leadership</h3>
             <p class="skill-card__desc">Guiding teams toward shared goals</p>
           </article>
 
           <article class="skill-card">
-            <div class="skill-card__icon">&#9829;</div>
+            <div class="skill-card__icon skill-card__icon--soft">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <line x1="19" y1="8" x2="19" y2="14"></line>
+                <line x1="22" y1="11" x2="16" y2="11"></line>
+              </svg>
+            </div>
             <h3 class="skill-card__title">Teamwork</h3>
             <p class="skill-card__desc">Collaborative problem solving</p>
           </article>
 
           <article class="skill-card">
-            <div class="skill-card__icon">&#9993;</div>
+            <div class="skill-card__icon skill-card__icon--soft">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
             <h3 class="skill-card__title">Communication</h3>
             <p class="skill-card__desc">Clear &amp; effective expression</p>
           </article>
@@ -180,6 +213,7 @@
     <!-- ========== Education ========== -->
     <section class="section education" id="education">
       <div class="container">
+        <p class="section__label">Background</p>
         <h2 class="section__title">Education</h2>
         <div class="section__divider"></div>
 
@@ -217,36 +251,65 @@
     <!-- ========== Leadership & Activities ========== -->
     <section class="section leadership" id="leadership">
       <div class="container">
+        <p class="section__label">Experience</p>
         <h2 class="section__title">Leadership &amp; Activities</h2>
         <div class="section__divider"></div>
 
         <div class="leadership__grid">
           <article class="leadership-card card">
-            <div class="leadership-card__icon" aria-hidden="true">&#128176;</div>
-            <h3 class="leadership-card__title">Treasurer</h3>
-            <p class="leadership-card__org">G.Y.A.N. Club</p>
-            <p class="leadership-card__desc">Managing club finances and supporting organized student initiatives.</p>
+            <span class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="1" x2="12" y2="23"></line>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+            </span>
+            <div class="leadership-card__body">
+              <h3 class="leadership-card__title">Treasurer</h3>
+              <p class="leadership-card__org">G.Y.A.N. Club</p>
+              <p class="leadership-card__desc">Managing club finances and supporting organized student initiatives.</p>
+            </div>
           </article>
 
           <article class="leadership-card card">
-            <div class="leadership-card__icon" aria-hidden="true">&#128081;</div>
-            <h3 class="leadership-card__title">Former President</h3>
-            <p class="leadership-card__org">Pokhara Metropolitan Child Forum Ward No. 2</p>
-            <p class="leadership-card__desc">Led youth advocacy programs and community engagement activities.</p>
+            <span class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+            </span>
+            <div class="leadership-card__body">
+              <h3 class="leadership-card__title">Former President</h3>
+              <p class="leadership-card__org">Pokhara Metropolitan Child Forum Ward No. 2</p>
+              <p class="leadership-card__desc">Led youth advocacy programs and community engagement activities.</p>
+            </div>
           </article>
 
           <article class="leadership-card card">
-            <div class="leadership-card__icon" aria-hidden="true">&#128588;</div>
-            <h3 class="leadership-card__title">Volunteer</h3>
-            <p class="leadership-card__org">Voice of Children (VOC)</p>
-            <p class="leadership-card__desc">Contributed time and effort to support children's welfare initiatives.</p>
+            <span class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </span>
+            <div class="leadership-card__body">
+              <h3 class="leadership-card__title">Volunteer</h3>
+              <p class="leadership-card__org">Voice of Children (VOC)</p>
+              <p class="leadership-card__desc">Contributed time and effort to support children's welfare initiatives.</p>
+            </div>
           </article>
 
           <article class="leadership-card card">
-            <div class="leadership-card__icon" aria-hidden="true">&#127928;</div>
-            <h3 class="leadership-card__title">Guitarist &amp; Stage Performer</h3>
-            <p class="leadership-card__org">Creative &amp; Cultural Activities</p>
-            <p class="leadership-card__desc">Performed on stage, building confidence and creative expression.</p>
+            <span class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 18V5l12-2v13"></path>
+                <circle cx="6" cy="18" r="3"></circle>
+                <circle cx="18" cy="16" r="3"></circle>
+              </svg>
+            </span>
+            <div class="leadership-card__body">
+              <h3 class="leadership-card__title">Guitarist &amp; Stage Performer</h3>
+              <p class="leadership-card__org">Creative &amp; Cultural Activities</p>
+              <p class="leadership-card__desc">Performed on stage, building confidence and creative expression.</p>
+            </div>
           </article>
         </div>
       </div>
@@ -255,14 +318,20 @@
     <!-- ========== Contact ========== -->
     <section class="section contact" id="contact">
       <div class="container">
+        <p class="section__label">Get in Touch</p>
         <h2 class="section__title">Contact</h2>
         <div class="section__divider"></div>
-        <p class="section__subtitle">Let's connect — I'm open to internships and collaboration opportunities.</p>
+        <p class="section__subtitle">Open to internships, collaborations, and professional opportunities.</p>
 
         <div class="contact__grid">
           <div class="contact__info">
             <article class="contact-card card">
-              <div class="contact-card__icon" aria-hidden="true">&#9993;</div>
+              <span class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
               <div>
                 <h3 class="contact-card__label">Email</h3>
                 <a href="mailto:asmitpara89@gmail.com" class="contact-card__value">asmitpara89@gmail.com</a>
@@ -270,7 +339,11 @@
             </article>
 
             <article class="contact-card card">
-              <div class="contact-card__icon" aria-hidden="true">&#128222;</div>
+              <span class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
               <div>
                 <h3 class="contact-card__label">Phone</h3>
                 <a href="tel:+9779829115665" class="contact-card__value">+977 9829115665</a>
@@ -278,7 +351,12 @@
             </article>
 
             <article class="contact-card card">
-              <div class="contact-card__icon" aria-hidden="true">&#128205;</div>
+              <span class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
               <div>
                 <h3 class="contact-card__label">Location</h3>
                 <p class="contact-card__value">Pokhara, Nepal</p>
@@ -289,13 +367,12 @@
           <div class="contact__social card">
             <h3 class="contact__social-title">Find Me Online</h3>
             <div class="contact__social-links">
-              <!-- Replace # with your actual profile URLs -->
               <a href="#" class="social-link social-link--linkedin" aria-label="LinkedIn profile">
-                <span class="social-link__icon" aria-hidden="true">in</span>
+                <span class="social-link__icon">in</span>
                 <span>LinkedIn</span>
               </a>
               <a href="#" class="social-link social-link--github" aria-label="GitHub profile">
-                <span class="social-link__icon" aria-hidden="true">&#60;/&#62;</span>
+                <span class="social-link__icon">&lt;/&gt;</span>
                 <span>GitHub</span>
               </a>
             </div>
@@ -307,11 +384,10 @@
 
   </main>
 
-  <!-- ========== Footer ========== -->
   <footer class="footer">
     <div class="container footer__inner">
       <p>&copy; 2026 Asmit Parajuli. All rights reserved.</p>
-      <a href="#top" class="footer__back">Back to top &uarr;</a>
+      <a href="#top" class="footer__back">Back to top</a>
     </div>
   </footer>
 

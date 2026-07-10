@@ -86,6 +86,16 @@ ul {
   padding: 5rem 0;
 }
 
+.section__label {
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
 .section__title {
   font-size: clamp(1.75rem, 4vw, 2.25rem);
   font-weight: 700;
@@ -176,10 +186,10 @@ ul {
 }
 
 .nav__logo {
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   font-weight: 700;
   color: var(--color-dark);
-  letter-spacing: -0.5px;
+  letter-spacing: -0.3px;
 }
 
 .nav__logo span {
@@ -370,8 +380,8 @@ ul {
 .about__goals-list li {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  padding: 0.75rem 0;
+  gap: 1rem;
+  padding: 0.875rem 0;
   font-weight: 500;
   color: var(--color-dark);
   border-bottom: 1px solid var(--color-border);
@@ -381,9 +391,32 @@ ul {
   border-bottom: none;
 }
 
-.goal-icon {
+/* ---------- Shared Icon Box (SVG icons, no emojis) ---------- */
+.icon-box {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, #eff6ff, #dbeafe);
   color: var(--color-primary);
-  font-size: 0.6rem;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-box svg {
+  width: 22px;
+  height: 22px;
+}
+
+.icon-box--sm {
+  width: 40px;
+  height: 40px;
+}
+
+.icon-box--sm svg {
+  width: 18px;
+  height: 18px;
 }
 
 /* ---------- Skills Section ---------- */
@@ -425,6 +458,11 @@ ul {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.skill-card__icon--soft svg {
+  width: 24px;
+  height: 24px;
 }
 
 .skill-card__title {
@@ -532,13 +570,15 @@ ul {
 }
 
 .leadership-card {
-  padding: 2rem;
-  text-align: center;
+  padding: 1.75rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  text-align: left;
 }
 
-.leadership-card__icon {
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
+.leadership-card__body {
+  flex: 1;
 }
 
 .leadership-card__title {
@@ -586,16 +626,9 @@ ul {
   padding: 1.5rem;
 }
 
-.contact-card__icon {
-  font-size: 1.5rem;
+.contact-card .icon-box {
   width: 52px;
   height: 52px;
-  background: #eff6ff;
-  border-radius: var(--radius-sm);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
 }
 
 .contact-card__label {
