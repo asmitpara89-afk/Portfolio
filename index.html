@@ -33,6 +33,7 @@
         <li><a href="#skills" class="nav__link">Skills</a></li>
         <li><a href="#education" class="nav__link">Education</a></li>
         <li><a href="#leadership" class="nav__link">Leadership</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
         <li><a href="#contact" class="nav__link">Contact</a></li>
       </ul>
     </nav>
@@ -55,10 +56,10 @@
           <a href="#contact" class="btn btn--primary">Contact Me</a>
         </div>
         <div class="hero__image-wrapper">
-          <img src="images/Asmik.jpeg" alt="Asmit Parajuli" class="hero__image">
+          <div class="hero__image-frame">
+            <img src="images/Asmik.jpeg" alt="Asmit Parajuli" class="hero__image" width="320" height="320">
+          </div>
         </div>
-
-      </div>
       </div>
     </section>
 
@@ -319,6 +320,97 @@
       </div>
     </section>
 
+    <!-- ========== Projects ========== -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <p class="section__label">Portfolio</p>
+        <h2 class="section__title">Projects</h2>
+        <div class="section__divider"></div>
+        <p class="section__subtitle">Selected work showcasing my programming skills and web development practice.</p>
+
+        <div class="projects__grid">
+          <article class="project-card card">
+            <div class="project-card__header">
+              <span class="project-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </span>
+              <h3 class="project-card__title">Terminal-Based Contact Management System</h3>
+            </div>
+            <p class="project-card__desc">
+              A menu-driven console application developed in C++ that allows users to add, view,
+              search, update, and delete contacts. The application stores contact information
+              permanently using file handling.
+            </p>
+            <div class="project-card__block">
+              <h4 class="project-card__label">Technologies</h4>
+              <ul class="project-card__tags">
+                <li class="project-card__tag">C++</li>
+                <li class="project-card__tag">OOP</li>
+                <li class="project-card__tag">STL Vector</li>
+                <li class="project-card__tag">File Handling</li>
+              </ul>
+            </div>
+            <div class="project-card__block">
+              <h4 class="project-card__label">Key Features</h4>
+              <ul class="project-card__features">
+                <li>Add Contact</li>
+                <li>View Contacts</li>
+                <li>Search Contact</li>
+                <li>Update Contact</li>
+                <li>Delete Contact</li>
+                <li>Persistent Data Storage</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="project-card card">
+            <div class="project-card__header">
+              <span class="project-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <div class="project-card__title-group">
+                <h3 class="project-card__title">Personal Portfolio Website</h3>
+                <span class="project-card__badge">Current</span>
+              </div>
+            </div>
+            <p class="project-card__desc">
+              A responsive single-page portfolio website developed using HTML and CSS to showcase
+              my education, skills, leadership experience, projects, and contact information.
+            </p>
+            <div class="project-card__block">
+              <h4 class="project-card__label">Technologies</h4>
+              <ul class="project-card__tags">
+                <li class="project-card__tag">HTML5</li>
+                <li class="project-card__tag">CSS3</li>
+                <li class="project-card__tag">Flexbox</li>
+                <li class="project-card__tag">CSS Grid</li>
+                <li class="project-card__tag">Responsive Design</li>
+              </ul>
+            </div>
+            <div class="project-card__block">
+              <h4 class="project-card__label">Key Features</h4>
+              <ul class="project-card__features">
+                <li>Responsive Layout</li>
+                <li>Professional UI</li>
+                <li>About Me Section</li>
+                <li>Skills Section</li>
+                <li>Education Section</li>
+                <li>Projects Section</li>
+                <li>Contact Form</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ========== Contact ========== -->
     <section class="section contact" id="contact">
       <div class="container">
@@ -370,19 +462,32 @@
             </article>
           </div>
 
-          <div class="contact__social card">
-            <h3 class="contact__social-title">Find Me Online</h3>
-            <div class="contact__social-links">
-              <a href="#" class="social-link social-link--linkedin" aria-label="LinkedIn profile">
-                <span class="social-link__icon">in</span>
-                <span>LinkedIn</span>
-              </a>
-              <a href="#" class="social-link social-link--github" aria-label="GitHub profile">
-                <span class="social-link__icon">&lt;/&gt;</span>
-                <span>GitHub</span>
-              </a>
-            </div>
-            <a href="mailto:asmitpara89@gmail.com" class="btn btn--primary btn--full">Send an Email</a>
+          <div class="contact__form card">
+            <h3 class="contact__form-title">Send a Message</h3>
+            <form class="form" action="https://formsubmit.co/asmitpara89@gmail.com" method="POST">
+              <input type="hidden" name="_subject" value="New message from portfolio">
+              <input type="text" name="_honey" class="form__honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+              <div class="form__group">
+                <label for="contact-name" class="form__label">Full Name</label>
+                <input type="text" id="contact-name" name="name" class="form__input" required
+                  placeholder="Your full name" autocomplete="name">
+              </div>
+
+              <div class="form__group">
+                <label for="contact-email" class="form__label">Email Address</label>
+                <input type="email" id="contact-email" name="email" class="form__input" required
+                  placeholder="you@example.com" autocomplete="email">
+              </div>
+
+              <div class="form__group">
+                <label for="contact-message" class="form__label">Message</label>
+                <textarea id="contact-message" name="message" class="form__input form__textarea" required
+                  placeholder="Write your message here..." rows="5"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            </form>
           </div>
         </div>
       </div>
