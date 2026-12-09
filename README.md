@@ -2,7 +2,7 @@
 
 A clean, modern, and fully responsive single-page portfolio website built with **HTML5** and **CSS3**.
 
-**Live Demo:** [your-username.github.io/portfolio](https://your-username.github.io/portfolio)
+**Live Demo:** [your-username.github.io/portfolio](asmitpara89-afk.github.io/portfolio)
 
 ---
 
